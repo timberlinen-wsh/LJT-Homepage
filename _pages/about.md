@@ -19,17 +19,17 @@ I am a first-year PhD candidate at the HKUST NLP Group. My research focuses on n
 
 ## Academic Background
 
-- **Ph.D. in Computer Science (2024–Present)** at Hong Kong University of Science and Technology
-- **B.Eng. (2020–2024)** at Shanghai Jiao Tong University (SJTU)
+- **Ph.D. in Computer Science (2024-Present)** at Hong Kong University of Science and Technology
+- **B.Eng. (2020-2024)** at Shanghai Jiao Tong University (SJTU)
 - **Graduated from Shanghai Jiao Tong University (SJTU) in June 2024**
 - **Zhiyuan Honor Scholarship** at Shanghai Jiao Tong University
 
 ## Research Experience
 
-- **Research Intern at MINIMAX** (February 2025 – Present)
-- **Research Intern at Tencent WXG** (June 2024 – September 2024)
+- **Research Intern at MINIMAX** (February 2025 - Present)
+- **Research Intern at Tencent WXG** (June 2024 - September 2024)
   - Advisor: Zifei Shan
-- **Research Intern at Shanghai AI Lab** (June 2023 – December 2023)
+- **Research Intern at Shanghai AI Lab** (June 2023 - December 2023)
   - Advisor: Prof. Yu Cheng
 
 ## Publications

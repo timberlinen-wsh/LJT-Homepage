@@ -19,24 +19,25 @@ I am a first-year PhD candidate at the HKUST NLP Group. My research focuses on n
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
-- **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024 (graduated June 2024)
-- **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
+- **Ph.D. in Computer Science (2024–Present)** at Hong Kong University of Science and Technology
+- **B.Eng. (2020–2024)** at Shanghai Jiao Tong University (SJTU)
+- **Graduated from Shanghai Jiao Tong University (SJTU) in June 2024**
+- **Zhiyuan Honor Scholarship** at Shanghai Jiao Tong University
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025 – Present
-- **Research Intern**, Tencent WXG, June 2024 – September 2024
+- **Research Intern at MINIMAX** (February 2025 – Present)
+- **Research Intern at Tencent WXG** (June 2024 – September 2024)
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023 – December 2023
+- **Research Intern at Shanghai AI Lab** (June 2023 – December 2023)
   - Advisor: Prof. Yu Cheng
 
 ## Publications
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** *arXiv*, 2025. First author.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** *Arxiv*, 2025. First author.
    - Authors: Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
    - Code repository: available on GitHub.
-2. **On the Perception Bottleneck of VLMs for Chart Understanding.** *arXiv*, 2025. First author.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding.** *Arxiv*, 2025. First author.
    - Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
    - Code repository: Vision4Chart.
 3. **On the Universal Truthfulness Hyperplane Inside LLMs.** *EMNLP 2024*. First author.
